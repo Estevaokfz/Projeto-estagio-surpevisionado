@@ -1,0 +1,160 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\estev\\Documents\\Projeto-Estagio-Supervisionado\\GostinhoDeMae\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7E521B4F-3AA0-4AE5-9C95-0B0078E29A63}|GostinhoDeMae\\GostinhoDeMae.csproj|c:\\users\\estev\\documents\\projeto-estagio-supervisionado\\gostinhodemae\\gostinhodemae\\repositories\\produtorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E521B4F-3AA0-4AE5-9C95-0B0078E29A63}|GostinhoDeMae\\GostinhoDeMae.csproj|solutionrelative:gostinhodemae\\repositories\\produtorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E521B4F-3AA0-4AE5-9C95-0B0078E29A63}|GostinhoDeMae\\GostinhoDeMae.csproj|C:\\Users\\estev\\Documents\\Projeto-Estagio-Supervisionado\\GostinhoDeMae\\gostinhodemae\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E521B4F-3AA0-4AE5-9C95-0B0078E29A63}|GostinhoDeMae\\GostinhoDeMae.csproj|solutionrelative:gostinhodemae\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E521B4F-3AA0-4AE5-9C95-0B0078E29A63}|GostinhoDeMae\\GostinhoDeMae.csproj|C:\\Users\\estev\\Documents\\Projeto-Estagio-Supervisionado\\GostinhoDeMae\\gostinhodemae\\repositories\\categoriarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E521B4F-3AA0-4AE5-9C95-0B0078E29A63}|GostinhoDeMae\\GostinhoDeMae.csproj|solutionrelative:gostinhodemae\\repositories\\categoriarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E521B4F-3AA0-4AE5-9C95-0B0078E29A63}|GostinhoDeMae\\GostinhoDeMae.csproj|C:\\Users\\estev\\Documents\\Projeto-Estagio-Supervisionado\\GostinhoDeMae\\gostinhodemae\\frmcategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7E521B4F-3AA0-4AE5-9C95-0B0078E29A63}|GostinhoDeMae\\GostinhoDeMae.csproj|solutionrelative:gostinhodemae\\frmcategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E521B4F-3AA0-4AE5-9C95-0B0078E29A63}|GostinhoDeMae\\GostinhoDeMae.csproj|C:\\Users\\estev\\Documents\\Projeto-Estagio-Supervisionado\\GostinhoDeMae\\gostinhodemae\\frmhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7E521B4F-3AA0-4AE5-9C95-0B0078E29A63}|GostinhoDeMae\\GostinhoDeMae.csproj|solutionrelative:gostinhodemae\\frmhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E521B4F-3AA0-4AE5-9C95-0B0078E29A63}|GostinhoDeMae\\GostinhoDeMae.csproj|C:\\Users\\estev\\Documents\\Projeto-Estagio-Supervisionado\\GostinhoDeMae\\gostinhodemae\\frmproduto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7E521B4F-3AA0-4AE5-9C95-0B0078E29A63}|GostinhoDeMae\\GostinhoDeMae.csproj|solutionrelative:gostinhodemae\\frmproduto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E521B4F-3AA0-4AE5-9C95-0B0078E29A63}|GostinhoDeMae\\GostinhoDeMae.csproj|C:\\Users\\estev\\Documents\\Projeto-Estagio-Supervisionado\\GostinhoDeMae\\gostinhodemae\\frmprodutosvendidos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7E521B4F-3AA0-4AE5-9C95-0B0078E29A63}|GostinhoDeMae\\GostinhoDeMae.csproj|solutionrelative:gostinhodemae\\frmprodutosvendidos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E521B4F-3AA0-4AE5-9C95-0B0078E29A63}|GostinhoDeMae\\GostinhoDeMae.csproj|C:\\Users\\estev\\Documents\\Projeto-Estagio-Supervisionado\\GostinhoDeMae\\gostinhodemae\\frmcategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E521B4F-3AA0-4AE5-9C95-0B0078E29A63}|GostinhoDeMae\\GostinhoDeMae.csproj|solutionrelative:gostinhodemae\\frmcategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\estev\\Documents\\Projeto-Estagio-Supervisionado\\GostinhoDeMae\\GostinhoDeMae\\Program.cs",
+              "RelativeDocumentMoniker": "GostinhoDeMae\\Program.cs",
+              "ToolTip": "C:\\Users\\estev\\Documents\\Projeto-Estagio-Supervisionado\\GostinhoDeMae\\GostinhoDeMae\\Program.cs",
+              "RelativeToolTip": "GostinhoDeMae\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T19:31:56.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProdutoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\estev\\Documents\\Projeto-Estagio-Supervisionado\\GostinhoDeMae\\GostinhoDeMae\\Repositories\\ProdutoRepository.cs",
+              "RelativeDocumentMoniker": "GostinhoDeMae\\Repositories\\ProdutoRepository.cs",
+              "ToolTip": "C:\\Users\\estev\\Documents\\Projeto-Estagio-Supervisionado\\GostinhoDeMae\\GostinhoDeMae\\Repositories\\ProdutoRepository.cs*",
+              "RelativeToolTip": "GostinhoDeMae\\Repositories\\ProdutoRepository.cs*",
+              "ViewState": "AgIAAIQAAAAAAAAAAADwv5wAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T19:31:17.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CategoriaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\estev\\Documents\\Projeto-Estagio-Supervisionado\\GostinhoDeMae\\GostinhoDeMae\\Repositories\\CategoriaRepository.cs",
+              "RelativeDocumentMoniker": "GostinhoDeMae\\Repositories\\CategoriaRepository.cs",
+              "ToolTip": "C:\\Users\\estev\\Documents\\Projeto-Estagio-Supervisionado\\GostinhoDeMae\\GostinhoDeMae\\Repositories\\CategoriaRepository.cs",
+              "RelativeToolTip": "GostinhoDeMae\\Repositories\\CategoriaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T19:31:04.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmProdutosVendidos.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\estev\\Documents\\Projeto-Estagio-Supervisionado\\GostinhoDeMae\\GostinhoDeMae\\FrmProdutosVendidos.cs",
+              "RelativeDocumentMoniker": "GostinhoDeMae\\FrmProdutosVendidos.cs",
+              "ToolTip": "C:\\Users\\estev\\Documents\\Projeto-Estagio-Supervisionado\\GostinhoDeMae\\GostinhoDeMae\\FrmProdutosVendidos.cs [Design]",
+              "RelativeToolTip": "GostinhoDeMae\\FrmProdutosVendidos.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T18:29:47.921Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmProduto.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\estev\\Documents\\Projeto-Estagio-Supervisionado\\GostinhoDeMae\\GostinhoDeMae\\FrmProduto.cs",
+              "RelativeDocumentMoniker": "GostinhoDeMae\\FrmProduto.cs",
+              "ToolTip": "C:\\Users\\estev\\Documents\\Projeto-Estagio-Supervisionado\\GostinhoDeMae\\GostinhoDeMae\\FrmProduto.cs [Design]",
+              "RelativeToolTip": "GostinhoDeMae\\FrmProduto.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T18:09:21.354Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmCategoria.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\estev\\Documents\\Projeto-Estagio-Supervisionado\\GostinhoDeMae\\GostinhoDeMae\\FrmCategoria.cs",
+              "RelativeDocumentMoniker": "GostinhoDeMae\\FrmCategoria.cs",
+              "ToolTip": "C:\\Users\\estev\\Documents\\Projeto-Estagio-Supervisionado\\GostinhoDeMae\\GostinhoDeMae\\FrmCategoria.cs [Design]",
+              "RelativeToolTip": "GostinhoDeMae\\FrmCategoria.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T17:58:33.564Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FrmCategoria.cs",
+              "DocumentMoniker": "C:\\Users\\estev\\Documents\\Projeto-Estagio-Supervisionado\\GostinhoDeMae\\GostinhoDeMae\\FrmCategoria.cs",
+              "RelativeDocumentMoniker": "GostinhoDeMae\\FrmCategoria.cs",
+              "ToolTip": "C:\\Users\\estev\\Documents\\Projeto-Estagio-Supervisionado\\GostinhoDeMae\\GostinhoDeMae\\FrmCategoria.cs",
+              "RelativeToolTip": "GostinhoDeMae\\FrmCategoria.cs",
+              "ViewState": "AgIAAKQAAAAAAAAAAAAnwLMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T18:00:21.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmHome.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\estev\\Documents\\Projeto-Estagio-Supervisionado\\GostinhoDeMae\\GostinhoDeMae\\FrmHome.cs",
+              "RelativeDocumentMoniker": "GostinhoDeMae\\FrmHome.cs",
+              "ToolTip": "C:\\Users\\estev\\Documents\\Projeto-Estagio-Supervisionado\\GostinhoDeMae\\GostinhoDeMae\\FrmHome.cs [Design]",
+              "RelativeToolTip": "GostinhoDeMae\\FrmHome.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T15:25:47.624Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

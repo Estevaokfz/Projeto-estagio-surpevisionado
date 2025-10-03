@@ -1,0 +1,17 @@
+# Visual Studio / .NET
+.vs/
+bin/
+obj/
+Debug/
+Release/
+
+# Arquivos de usuário
+*.user
+*.suo
+*.tmp
+*.log
+*.cache
+
+# Pacotes NuGet
+packages/
+*.nupkg
